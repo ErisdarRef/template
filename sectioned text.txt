@@ -1,6 +1,6 @@
 @brief      x
 @details    x
-@auth       Justin Reina
+@auth       Justin Reina, Embedded Connectivity Engineer (Contractor via LTTS)
 @date       x
 
 @section 	Notes
